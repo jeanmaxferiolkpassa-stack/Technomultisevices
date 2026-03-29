@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechnoMultiServices</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+header {
+    background: linear-gradient(135deg, #0ea5e9, #22c55e);
+    padding: 60px 20px;
+    text-align: center;
+    position: relative;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.lang-switch {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+section {
+    padding: 50px 20px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.highlight {
+    background: #22c55e;
+    color: black;
+    padding: 30px;
+    text-align: center;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+}
+</style>
+</head>
+
+<body>
+
+<div class="lang-switch">
+    <button class="btn" onclick="setLang('fr')">FR</button>
+    <button class="btn" onclick="setLang('en')">EN</button>
+</div>
+
+<header>
+    <h1 id="title">TechnoMultiServices</h1>
+    <p id="subtitle">Innovation | Trading | Développement</p>
+    <a href="https://wa.me/2250152724415" class="btn" id="contactBtn">Contact WhatsApp</a>
+</header>
+
+<section>
+    <h2 style="text-align:center;" id="servicesTitle">Nos Services</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+            <h3 id="s1">Création & Développement Web</h3>
+            <p id="s1d">Sites vitrines, e-commerce et plateformes modernes.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3">
+            <h3 id="s2">Applications</h3>
+            <p id="s2d">Développement d’applications Android et web sur mesure.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3">
+            <h3 id="s3">Robots de Trading</h3>
+            <p id="s3d">Création de bots MT4/MT5 performants et automatisés.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1642543492481-44e81e3914a7">
+            <h3 id="s4">Automatisation</h3>
+            <p id="s4d">Transformation de vos stratégies en robots automatiques.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1621761191319-c6fb62004040">
+            <h3 id="s5">Formation Trading</h3>
+            <p id="s5d">Apprenez le trading Forex efficacement.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1621504450181-5d356f61d307">
+            <h3 id="s6">Crypto-monnaies</h3>
+            <p id="s6d">Apprenez à investir dans les cryptos.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1559526324-593bc073d938">
+            <h3 id="s7">Consultation & Orientation</h3>
+            <p id="s7d">Accompagnement personnalisé en Forex, crypto et robots.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="highlight">
+    <p id="highlightText">
+        💡 Vous avez une stratégie de trading ?<br><br>
+        Nous pouvons la transformer en robot automatique rentable.<br><br>
+        Contactez TechnoMultiServices !
+    </p>
+</section>
+
+<section style="text-align:center;">
+    <h2 id="contactTitle">Contact</h2>
+    <p>📞 +225 01 52 72 44 15</p>
+    <a href="https://wa.me/2250152724415" class="btn" id="chatBtn">Discuter sur WhatsApp</a>
+</section>
+
+<footer>
+    <p>© 2026 TechnoMultiServices</p>
+</footer>
+
+<script>
+const translations = {
+    fr: {
+        subtitle: "Innovation | Trading | Développement",
+        servicesTitle: "Nos Services",
+        s1: "Création & Développement Web",
+        s1d: "Sites vitrines, e-commerce et plateformes modernes.",
+        s2: "Applications",
+        s2d: "Développement d’applications Android et web sur mesure.",
+        s3: "Robots de Trading",
+        s3d: "Création de bots MT4/MT5 performants et automatisés.",
+        s4: "Automatisation",
+        s4d: "Transformation de vos stratégies en robots automatiques.",
+        s5: "Formation Trading",
+        s5d: "Apprenez le trading Forex efficacement.",
+        s6: "Crypto-monnaies",
+        s6d: "Apprenez à investir dans les cryptos.",
+        s7: "Consultation & Orientation",
+        s7d: "Accompagnement personnalisé en Forex, crypto et robots.",
+        highlight: "💡 Vous avez une stratégie de trading ?<br><br>Nous pouvons la transformer en robot automatique rentable.<br><br>Contactez TechnoMultiServices !",
+        contact: "Contact",
+        chat: "Discuter sur WhatsApp"
+    },
+    en: {
+        subtitle: "Innovation | Trading | Development",
+        servicesTitle: "Our Services",
+        s1: "Web Development",
+        s1d: "Modern websites and e-commerce solutions.",
+        s2: "Applications",
+        s2d: "Android and web app development.",
+        s3: "Trading Bots",
+        s3d: "Automated MT4/MT5 trading robots.",
+        s4: "Automation",
+        s4d: "Turn your strategies into automated systems.",
+        s5: "Trading Training",
+        s5d: "Learn Forex trading effectively.",
+        s6: "Cryptocurrency",
+        s6d: "Learn how to invest in crypto.",
+        s7: "Consulting",
+        s7d: "Personal guidance in trading and bots.",
+        highlight: "💡 Do you have a trading strategy?<br><br>We can turn it into a profitable automated robot.<br><br>Contact TechnoMultiServices!",
+        contact: "Contact",
+        chat: "Chat on WhatsApp"
+    }
+};
+
+function setLang(lang) {
+    const t = translations[lang];
+
+    document.getElementById("subtitle").innerText = t.subtitle;
+    document.getElementById("servicesTitle").innerText = t.servicesTitle;
+
+    for(let i = 1; i <= 7; i++) {
+        document.getElementById("s"+i).innerText = t["s"+i];
+        document.getElementById("s"+i+"d").innerText = t["s"+i+"d"];
+    }
+
+    document.getElementById("highlightText").innerHTML = t.highlight;
+    document.getElementById("contactTitle").innerText = t.contact;
+    document.getElementById("chatBtn").innerText = t.chat;
+}
+</script>
+
+</body>
+</html>
